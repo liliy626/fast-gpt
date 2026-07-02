@@ -44,7 +44,7 @@ const nextConfig: NextConfig = {
     SYSTEM_FAVICON: appEnv.SYSTEM_FAVICON
   },
   i18n: {
-    defaultLocale: 'en',
+    defaultLocale: 'zh-CN',
     locales: ['en', 'zh-CN', 'zh-Hant'],
     localeDetection: false
   },
