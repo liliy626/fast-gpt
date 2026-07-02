@@ -26,7 +26,7 @@ const { definePartsStyle: tablePart, defineMultiStyleConfig: tableMultiStyle } =
 const { definePartsStyle: radioParts, defineMultiStyleConfig: radioStyle } =
   createMultiStyleConfigHelpers(radioAnatomy.keys);
 
-export const shadowLight = '0px 0px 0px 2.4px rgba(51, 112, 255, 0.15)';
+export const shadowLight = '0px 0px 0px 2.4px rgba(30, 58, 138, 0.15)';
 
 // 按键
 const Button = defineStyleConfig({
@@ -890,23 +890,23 @@ export const theme = extendTheme({
       900: '#111824'
     },
     primary: {
-      1: 'rgba(51, 112, 255, 0.1)',
-      '015': 'rgba(51, 112, 255, 0.15)',
-      3: 'rgba(51, 112, 255, 0.3)',
-      5: 'rgba(51, 112, 255, 0.5)',
-      7: 'rgba(51, 112, 255, 0.7)',
-      9: 'rgba(51, 112, 255, 0.9)',
+      1: 'rgba(30, 58, 138, 0.1)',
+      '015': 'rgba(30, 58, 138, 0.15)',
+      3: 'rgba(30, 58, 138, 0.3)',
+      5: 'rgba(30, 58, 138, 0.5)',
+      7: 'rgba(30, 58, 138, 0.7)',
+      9: 'rgba(30, 58, 138, 0.9)',
 
-      50: '#F0F4FF',
-      100: '#E1EAFF',
-      200: '#C5D7FF',
-      300: '#94B5FF',
-      400: '#5E8FFF',
-      500: '#487FFF',
-      600: '#3370FF',
-      700: '#2B5FD9',
-      800: '#2450B5',
-      900: '#1D4091'
+      50: '#EEF4FF',
+      100: '#DDE9FF',
+      200: '#BCD2FF',
+      300: '#8FB2FF',
+      400: '#5D8BFF',
+      500: '#3765E8',
+      600: '#1F4EB8',
+      700: '#1E3A8A',
+      800: '#172D6B',
+      900: '#10224F'
     },
     blue: {
       1: 'rgba(51, 112, 255, 0.1)',
